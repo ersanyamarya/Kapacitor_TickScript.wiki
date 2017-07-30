@@ -1,5 +1,6 @@
 ![logosmallest](https://user-images.githubusercontent.com/28115284/28752838-6742ded2-7546-11e7-9787-ed485d13338c.png)
 ### TICKscript Language
+![logosmallestd](https://user-images.githubusercontent.com/28115284/28752842-881291c0-7546-11e7-9277-bd89186ca933.png)
 Kapacitor is a data processing engine. It can process both stream and batch data. This guide will walk you through both workflows and teach you the basics of using and running a Kapacitor daemon.
 
 * Kapacitor uses a DSL named TICKscript. The DSL is used to define the pipelines for processing data in Kapacitor.
