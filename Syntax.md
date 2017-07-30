@@ -33,12 +33,12 @@ Valid number literals:
 ```
 Units 		Meaning
 u or µ 		microseconds (1 millionth of a second)
-ms 			milliseconds (1 thousandth of a second)
-s 			second
-m 			minute
-h 			hour
-d 			day
-w 			week
+ms 		milliseconds (1 thousandth of a second)
+s 		second
+m 		minute
+h 		hour
+d 		day
+w 		week
 ```
 * **Statements**
 
