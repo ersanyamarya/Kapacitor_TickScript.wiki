@@ -1,5 +1,3 @@
-# Installation
-
 #### Requirements
 Installation of the InfluxDB package may require root or administrator privileges in order to complete successfully.
 #### Networking
