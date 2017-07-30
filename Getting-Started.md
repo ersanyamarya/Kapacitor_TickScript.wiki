@@ -1,5 +1,3 @@
-# Getting Started
-
 #### Writing the Tick Script
 
 * **create a file with the task name followed by ".tick"**
