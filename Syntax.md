@@ -31,14 +31,14 @@ Valid number literals:
 * Duration literals specify a length of time. An integer literal followed immediately (with no spaces) by a duration unit listed below is interpreted as a duration literal.
 * **Duration unit definitions**
 ```
-Units 	Meaning
-u or µ 	microseconds (1 millionth of a second)
-ms 		milliseconds (1 thousandth of a second)
-s 		second
-m 		minute
-h 		hour
-d 		day
-w 		week
+Units 		Meaning
+u or µ 		microseconds (1 millionth of a second)
+ms 			milliseconds (1 thousandth of a second)
+s 			second
+m 			minute
+h 			hour
+d 			day
+w 			week
 ```
 * **Statements**
 
