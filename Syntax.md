@@ -23,7 +23,7 @@ Valid number literals:
 
     1 	int64
     1.2	float64
-    5		int64
+    5	int64
     5.0	float64
     0.42	float64
     0400	octal int64
