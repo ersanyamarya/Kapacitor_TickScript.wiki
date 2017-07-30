@@ -1,11 +1,12 @@
 #### Description: 
 >This wiki contains all the required information about the tick script. 
-**Basic Information
-How to install
-Getting Started
-Syntax
-Grammar
-Lambda Expression**
+
+>**Basic Information**
+>**How to install**
+>**Getting Started**
+>**Syntax**
+>**Grammar**
+>**Lambda Expression**
 
 #### Owner: Sanyam Arya
 #### Refference:
